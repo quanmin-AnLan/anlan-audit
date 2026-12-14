@@ -10,7 +10,8 @@ import {
   childExternals,
 } from '../anlan-base/shared/vite-child-build'
 
-const prodBase = `${cdnConfig.cdnOrigin}/micro-apps/${cdnConfig.appName}/latest/`
+/** 相对路径：同一份产物可从 assets.anlan.xyz 或 assets.wnw.icu 打开 */
+const prodBase = './'
 
 export default defineConfig(({ mode }) => ({
   plugins: [
